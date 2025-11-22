@@ -1,3 +1,3 @@
-export const title = "Mini App Factory App";
-export const description = "This app was created by the Mini App Factory!";
+export const title = "Concept Map Generator";
+export const description = "Generate concept maps from a topic.";
 export const url = process.env.NEXT_PUBLIC_URL;
